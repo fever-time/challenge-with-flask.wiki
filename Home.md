@@ -1,5 +1,5 @@
 ### 🔗 라이브
-- <a href="https://fevertime.ml">https://fevertime.ml</a>
+- <a href="https://joinspeech.com">https://joinspeech.com</a>
 
 ### 🏠 소개
 - STT를 활용해 음성을 시각적으로 분석, 교정하는 웹 애플리케이션 서비스입니다.
