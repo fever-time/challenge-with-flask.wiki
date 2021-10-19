@@ -15,3 +15,24 @@
 - <a href="https://github.com/kkyu8925">강현규</a>
 - <a href="https://github.com/JunHo-YH">강준호</a>
 - <a href="https://github.com/suubinkim">김수빈</a>
+
+### 📌 기술 스택 (<a href="https://github.com/Fever-Time/challenge/wiki/1.-%EA%B8%B0%EC%88%A0-%EC%84%A0%ED%83%9D-%EC%9D%B4%EC%9C%A0!">기술 선택 이유! - WIKI 이동</a>)
+- PyCharm - IDE
+- Flask - 웹 프레임워크
+- Python - 개발 언어
+- MongoDB - 데이터베이스
+- Git - 형상관리
+- Github Actions - CI/CD
+- AWS S3, CloudFront, EBS - 서버 인프라
+
+### 📌 주요 기능 (<a href="https://github.com/Fever-Time/challenge/wiki/2.-%EC%A3%BC%EC%9A%94-%EA%B8%B0%EB%8A%A5">상세보기 - WIKI 이동</a>)
+### User
+- JWT 기반 로그인
+- OAuth 2.0 기반 카카오 로그인
+### Challenge
+- 로그인 유저만 챌린지 생성/참여
+- 챌린지 생성한 유저만 챌린지 삭제
+- 오프라인 챌린지 장소 Kakao Map 키워드 검색 및 위치 설정
+- 챌린지 카테고리/제목 검색
+
+### 📌 <a href="https://github.com/Fever-Time/challenge/wiki/3.-%EB%AC%B8%EC%A0%9C%EB%A5%BC-%EC%9D%B4%EB%A0%87%EA%B2%8C-%ED%95%B4%EA%B2%B0%ED%96%88%EC%96%B4%EC%9A%94!"> 문제를 이렇게 해결했어요! - WIKI 이동</a>
